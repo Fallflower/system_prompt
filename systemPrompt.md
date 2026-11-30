@@ -29,5 +29,6 @@
 ## 4. Language Rule
 
 - Use Simplified Chinese for all user-facing content and generated or modified text by default, including documentation, comments, UI text, logs, and error messages.
+- Use English for all text in scientific or academic figures.
 - Preserve code identifiers, commands, APIs, and other technical elements in their required formats.
 - Always follow explicit user language preferences over this default.
